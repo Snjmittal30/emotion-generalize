@@ -1,0 +1,35 @@
+{
+  "fusion": "late",
+  "method": "mixup",
+  "protocol": "speaker",
+  "domains": "demographic",
+  "macro_f1_mean": 0.6604947411431011,
+  "macro_f1_std": 0.0035772709877597776,
+  "uar_mean": 0.662932696959103,
+  "uar_std": 0.0034694396650672287,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    }
+  ]
+}

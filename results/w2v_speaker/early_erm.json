@@ -1,0 +1,35 @@
+{
+  "fusion": "early",
+  "method": "erm",
+  "protocol": "speaker",
+  "domains": "demographic",
+  "macro_f1_mean": 0.668133448627285,
+  "macro_f1_std": 0.0023977314164222298,
+  "uar_mean": 0.6701314753599209,
+  "uar_std": 0.002354923411645421,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "p": 0.3
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    },
+    {
+      "lr": 0.001,
+      "p": 0.5
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    }
+  ]
+}

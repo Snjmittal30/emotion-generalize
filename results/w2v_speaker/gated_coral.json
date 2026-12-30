@@ -1,0 +1,35 @@
+{
+  "fusion": "gated",
+  "method": "coral",
+  "protocol": "speaker",
+  "domains": "demographic",
+  "macro_f1_mean": 0.666017875850031,
+  "macro_f1_std": 0.001606128003248203,
+  "uar_mean": 0.6681621316317029,
+  "uar_std": 0.001481979104931084,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.001,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    }
+  ]
+}

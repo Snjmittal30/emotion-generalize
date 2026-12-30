@@ -1,0 +1,35 @@
+{
+  "fusion": "audio",
+  "method": "erm",
+  "protocol": "random",
+  "domains": "demographic",
+  "macro_f1_mean": 0.6084919523035821,
+  "macro_f1_std": 0.002522192175595006,
+  "uar_mean": 0.6118577056026073,
+  "uar_std": 0.0026130270053575998,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "p": 0.3
+    },
+    {
+      "lr": 0.001,
+      "p": 0.3
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    },
+    {
+      "lr": 0.001,
+      "p": 0.3
+    }
+  ]
+}

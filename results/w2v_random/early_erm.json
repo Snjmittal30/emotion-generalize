@@ -1,0 +1,35 @@
+{
+  "fusion": "early",
+  "method": "erm",
+  "protocol": "random",
+  "domains": "demographic",
+  "macro_f1_mean": 0.8371892563964721,
+  "macro_f1_std": 0.0006830551605187907,
+  "uar_mean": 0.837201762912961,
+  "uar_std": 0.000723317515025673,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "p": 0.2
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.5
+    },
+    {
+      "lr": 0.001,
+      "p": 0.2
+    },
+    {
+      "lr": 0.001,
+      "p": 0.3
+    },
+    {
+      "lr": 0.0003,
+      "p": 0.2
+    }
+  ]
+}
