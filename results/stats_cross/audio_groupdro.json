@@ -1,0 +1,19 @@
+{
+  "fusion": "audio",
+  "method": "groupdro",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.15653617295974948,
+  "macro_f1_std": 0.037434267885196375,
+  "uar_mean": 0.22118055555555555,
+  "uar_std": 0.02293638671735695,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "strength": 10.0
+    }
+  ]
+}

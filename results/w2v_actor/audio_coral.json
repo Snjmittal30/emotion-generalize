@@ -1,0 +1,35 @@
+{
+  "fusion": "audio",
+  "method": "coral",
+  "protocol": "speaker",
+  "domains": "actor",
+  "macro_f1_mean": 0.5984351968500214,
+  "macro_f1_std": 0.004379233600452456,
+  "uar_mean": 0.6017536964401308,
+  "uar_std": 0.004251805371120282,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    }
+  ]
+}

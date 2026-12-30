@@ -1,55 +1,55 @@
-# fusion-emotion
+# emotion-generalize
 
-Does audio-visual emotion recognition still work on speakers the model has never
-heard or seen, and at which fusion level does it degrade least?
+Audio-visual emotion recognition tested on speakers, and on a corpus, that the
+model never saw in training.
 
-**Status:** audio, video and three fusion levels run on all 7,442 CREMA-D clips.
-wav2vec 2.0 and the RAVDESS cross-corpus test have not been run.
+No audio, video or labels from the test domain are used for training, scaling or
+model selection. Full tables are in [`results/summary.md`](results/summary.md).
 
-On unseen speakers, fusion models lose about 0.2 macro-F1 compared with folds
-that share speakers, and no domain-generalization method tested beats ERM.
-See `results/comparisons.md` and `results/speaker.md`.
+| ERM, macro-F1 | Speakers shared | Speakers unseen | RAVDESS |
+| --- | --- | --- | --- |
+| video | 0.740 | 0.511 | 0.518 |
+| audio (wav2vec 2.0) | 0.608 | 0.593 | 0.276 |
+| early fusion | 0.837 | 0.668 | 0.452 |
+| late fusion | 0.799 | 0.655 | 0.423 |
+| gated fusion | 0.841 | 0.663 | 0.432 |
 
 ## Setting
 
-Multi-source domain generalization: no audio, video or labels from test speakers
-are used for training, scaling or model selection.
-
 | Part | Choice |
 | --- | --- |
-| Data | CREMA-D (6 emotions, 91 actors); RAVDESS speech as an unseen corpus |
-| Audio | 276-d time-averaged statistics, or wav2vec 2.0 mean and std |
+| Data | CREMA-D (7,442 clips, 91 actors); RAVDESS speech, six shared emotions (1,056 clips, 24 actors) |
+| Audio | 276-d time-averaged statistics, or wav2vec 2.0 (base) mean and std |
 | Video | 16 frames, one face box per clip, ImageNet ResNet-18, mean and std |
 | Fusion | early, late, gated |
 | Methods | ERM, class-conditional CORAL, DANN, GroupDRO, mixup, weight averaging |
-| Domains | sex x age groups of training actors (random groups as a control) |
-| Splits | 5 folds with disjoint speakers: 3 train, 1 validate, 1 test |
+| Domains | sex x age groups, or one domain per training actor |
+| Splits | 5 speaker-disjoint folds: 3 train, 1 validate, 1 test |
 | Scores | macro-F1 and UAR over 5 seeds; paired bootstrap over speakers |
 
 Each method gets six settings per fold, chosen on validation speakers with one
-seed. `wa` averages epoch weights from the sixth epoch on; it is a simpler
-relative of SWAD, not SWAD itself.
-
-MixStyle is left out. On mean-and-std pooled frame features, swapping style
-statistics amounts to interpolating whole inputs without their labels.
+seed. `wa` averages epoch weights from the sixth epoch on; it is simpler than
+SWAD. The CORAL term is averaged over dimensions.
 
 ## Run
 
     pip install -r requirements.txt
     python -m pytest                      # synthetic data only
     python scripts/download_crema.py --out data/crema
-    python scripts/extract_features.py --corpus crema --root data/crema --out features/crema.npz
-    D=data/crema/VideoDemographics.csv
-    python scripts/run.py --features features/crema.npz --demographics $D --fusions audio video early late gated --out results/speaker
-    python scripts/run.py --features features/crema.npz --demographics $D --protocol random --fusions audio video early late gated --methods erm --out results/random
-    python scripts/report.py results/speaker
-    python scripts/compare.py
-
-Cross-corpus (add `--audio wav2vec` to both extractions to use wav2vec):
-
+    python scripts/download_ravdess.py --out data/ravdess
+    python scripts/extract_features.py --corpus crema --root data/crema --audio-only --out features/crema_audio.npz
+    python scripts/add_video.py --audio features/crema_audio.npz --videos data/crema/VideoFlash --out features/crema.npz
+    python scripts/add_wav2vec.py --base features/crema.npz --audios data/crema/AudioWAV --out features/crema_w2v.npz
     python scripts/extract_features.py --corpus ravdess --root data/ravdess --out features/ravdess.npz
-    python scripts/run.py --features features/crema.npz --demographics $D --protocol cross --target features/ravdess.npz --out results/cross
+    python scripts/add_wav2vec.py --base features/ravdess.npz --audios data/ravdess --out features/ravdess_w2v.npz
+    scripts/run_all.sh {stats,w2v}_{speaker,cross}:{audio,video,early,late,gated}
+    scripts/run_all.sh {stats,w2v}_random:{audio,video,early,late,gated}
+    scripts/run_all.sh {stats,w2v}_actor:{audio,video,early,late,gated}
+    python scripts/summarise.py
 
-The ResNet-18 weights come from `download.pytorch.org` and wav2vec from
-`huggingface.co`. Datasets and features are not committed; follow each
-dataset's licence.
+Video does not depend on the audio descriptor, so the video results under
+`w2v_*` are copies of those under `stats_*`. The per-actor runs on the 276-d
+audio statistics were not done.
+
+Datasets and features are not committed. CREMA-D is under ODbL and RAVDESS under
+CC BY-NC-SA 4.0.

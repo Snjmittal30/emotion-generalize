@@ -1,0 +1,19 @@
+{
+  "fusion": "gated",
+  "method": "coral",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.28436368089534914,
+  "macro_f1_std": 0.015813443316804454,
+  "uar_mean": 0.35312499999999997,
+  "uar_std": 0.011805555555555533,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    }
+  ]
+}

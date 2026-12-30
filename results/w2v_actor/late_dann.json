@@ -1,0 +1,35 @@
+{
+  "fusion": "late",
+  "method": "dann",
+  "protocol": "speaker",
+  "domains": "actor",
+  "macro_f1_mean": 0.6503513167190601,
+  "macro_f1_std": 0.0046596830352043025,
+  "uar_mean": 0.653785468827772,
+  "uar_std": 0.004747570384945568,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.001,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.001,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    },
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    }
+  ]
+}

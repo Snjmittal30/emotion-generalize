@@ -1,0 +1,19 @@
+{
+  "fusion": "audio",
+  "method": "erm",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.27643986259206066,
+  "macro_f1_std": 0.04481011285607831,
+  "uar_mean": 0.34114583333333337,
+  "uar_std": 0.031799755354191335,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "p": 0.3
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fusion": "audio",
+  "method": "wa",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.2725435678153675,
+  "macro_f1_std": 0.010557367118676548,
+  "uar_mean": 0.33177083333333335,
+  "uar_std": 0.006665400632101533,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "p": 0.2
+    }
+  ]
+}

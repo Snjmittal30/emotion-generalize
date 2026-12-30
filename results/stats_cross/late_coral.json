@@ -1,0 +1,19 @@
+{
+  "fusion": "late",
+  "method": "coral",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.32179654277494524,
+  "macro_f1_std": 0.04578764496469644,
+  "uar_mean": 0.3897569444444444,
+  "uar_std": 0.03655328244579038,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    }
+  ]
+}

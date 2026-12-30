@@ -1,0 +1,19 @@
+{
+  "fusion": "late",
+  "method": "groupdro",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.42411830007125906,
+  "macro_f1_std": 0.023259936711868996,
+  "uar_mean": 0.4607638888888889,
+  "uar_std": 0.011053998180369175,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 0.1
+    }
+  ]
+}

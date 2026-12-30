@@ -1,0 +1,19 @@
+{
+  "fusion": "gated",
+  "method": "dann",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.27569338960418,
+  "macro_f1_std": 0.018591658443306264,
+  "uar_mean": 0.34965277777777776,
+  "uar_std": 0.014204317478529703,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fusion": "gated",
+  "method": "dann",
+  "protocol": "speaker",
+  "domains": "actor",
+  "macro_f1_mean": 0.6535665330707462,
+  "macro_f1_std": 0.004870760228002019,
+  "uar_mean": 0.6561089248011511,
+  "uar_std": 0.004449122609540953,
+  "modality_dropout": 0.0,
+  "n_test": 7442,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "strength": 10.0
+    },
+    {
+      "lr": 0.001,
+      "strength": 1.0
+    },
+    {
+      "lr": 0.001,
+      "strength": 1.0
+    },
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    },
+    {
+      "lr": 0.001,
+      "strength": 1.0
+    }
+  ]
+}

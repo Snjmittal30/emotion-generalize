@@ -1,0 +1,19 @@
+{
+  "fusion": "video",
+  "method": "erm",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.5178050427024086,
+  "macro_f1_std": 0.013122521319000382,
+  "uar_mean": 0.5460069444444444,
+  "uar_std": 0.016090668903796547,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "p": 0.2
+    }
+  ]
+}

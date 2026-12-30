@@ -1,0 +1,19 @@
+{
+  "fusion": "audio",
+  "method": "dann",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.19336691976820566,
+  "macro_f1_std": 0.044085833878609676,
+  "uar_mean": 0.24496527777777777,
+  "uar_std": 0.02845527951187206,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "strength": 0.1
+    }
+  ]
+}

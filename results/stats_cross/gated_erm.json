@@ -1,0 +1,19 @@
+{
+  "fusion": "gated",
+  "method": "erm",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.29106487587144503,
+  "macro_f1_std": 0.011762997886484789,
+  "uar_mean": 0.36302083333333335,
+  "uar_std": 0.007887372702500393,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "p": 0.3
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fusion": "late",
+  "method": "mixup",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.4067784992668516,
+  "macro_f1_std": 0.06000004300591349,
+  "uar_mean": 0.45920138888888895,
+  "uar_std": 0.04560721262436676,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    }
+  ]
+}

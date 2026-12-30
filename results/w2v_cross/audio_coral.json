@@ -1,0 +1,19 @@
+{
+  "fusion": "audio",
+  "method": "coral",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.2878068021607149,
+  "macro_f1_std": 0.04092226053422513,
+  "uar_mean": 0.3472222222222222,
+  "uar_std": 0.026477828921244992,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "strength": 0.1
+    }
+  ]
+}

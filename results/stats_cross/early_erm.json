@@ -1,0 +1,19 @@
+{
+  "fusion": "early",
+  "method": "erm",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.3334090998511783,
+  "macro_f1_std": 0.05596008812944567,
+  "uar_mean": 0.40625,
+  "uar_std": 0.044224853573653695,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "p": 0.5
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fusion": "gated",
+  "method": "mixup",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.4217207713860576,
+  "macro_f1_std": 0.031203417921725117,
+  "uar_mean": 0.49079861111111106,
+  "uar_std": 0.02325740996017304,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.0003,
+      "strength": 1.0
+    }
+  ]
+}

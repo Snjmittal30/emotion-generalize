@@ -1,0 +1,19 @@
+{
+  "fusion": "early",
+  "method": "dann",
+  "protocol": "cross",
+  "domains": "demographic",
+  "macro_f1_mean": 0.2593002019416516,
+  "macro_f1_std": 0.024305762919025666,
+  "uar_mean": 0.3300347222222222,
+  "uar_std": 0.017919829070606467,
+  "modality_dropout": 0.0,
+  "n_test": 1056,
+  "seeds": 5,
+  "chosen": [
+    {
+      "lr": 0.001,
+      "strength": 10.0
+    }
+  ]
+}
